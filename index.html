@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A&G Insurance Company LLC - Aseguramos tu lugar seguro</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Tira Superior de Ubicaciones -->
+    <div class="top-location-bar">
+        <span>MD Washintong</span> <span class="divider">|</span>
+        <span>Virginia</span> <span class="divider">|</span>
+        <span>Virginia West</span> <span class="divider">|</span>
+        <span>Pensilvania</span>
+    </div>
+
+    <!-- Encabezado / Navegación -->
+    <header class="navbar">
+        <div class="logo">
+            <h2>A&G <span>Insurance</span></h2>
+        </div>
+        <nav>
+            <a href="#coberturas">Seguros</a>
+            <a href="#aliados">Aseguradoras</a>
+            <a href="#nosotros">Nosotros</a>
+            <a href="#contacto">Contacto</a>
+            <button class="nav-btn-quote" id="openQuoteBtnNav">Haz tu cotización</button>
+        </nav>
+    </header>
+
+    <!-- Sección Principal / Hero con Fondo de Imagen -->
+    <section class="hero-header-bg">
+        <div class="hero-overlay-content">
+            <h1 class="hero-title">Aseguramos tu lugar seguro</h1>
+            <p class="hero-subtitle">Encuentra la cobertura ideal con las mejores tarifas y atención personalizada.</p>
+
+            <div class="hero-actions">
+                <a href="tel:+15551234567" class="btn-call"><i class="fa-solid fa-phone"></i> Llámanos</a>
+                <button class="btn-primary-hero" id="openQuoteBtnHero">Haz tu cotización <i
+                        class="fa-solid fa-arrow-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Misión y Visión (Ubicada justo después del Hero) -->
+    <section class="about-section" id="nosotros">
+        <div class="about-container">
+            <div class="about-card">
+                <div class="about-icon"><i class="fa-solid fa-bullseye"></i></div>
+                <h2>Misión</h2>
+                <p>Brindar tranquilidad y seguridad a nuestros clientes ofreciéndoles soluciones de seguros integrales,
+                    transparentes y personalizadas que protejan lo que más valoran en su vida y negocio.</p>
+            </div>
+
+            <div class="about-card">
+                <div class="about-icon"><i class="fa-solid fa-eye"></i></div>
+                <h2>Visión</h2>
+                <p>Ser la agencia de seguros líder y de mayor confianza, reconocida por nuestro compromiso con el
+                    servicio al cliente, innovación accesible y la protección firme de nuestras familias y comunidades.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Coberturas -->
+    <section class="services-section" id="coberturas">
+        <h2 class="section-title">Conoce y escoge lo que necesitas</h2>
+
+        <div class="cards-grid">
+            <div class="insurance-card">
+                <div class="card-image-container">
+                    <img src="assets/Seguro de autos.jpg" alt="Seguro de Auto">
+                </div>
+                <div class="card-body">
+                    <h3>Seguro de Auto</h3>
+                    <p>Protección integral en carretera contra accidentes, robo y daños a terceros con asistencia 24/7.
+                    </p>
+                </div>
+            </div>
+
+            <div class="insurance-card">
+                <div class="card-image-container">
+                    <img src="assets/comunidad-jovenes-positivos-juntos_23-2148431352.avif" alt="Seguro Personal">
+                </div>
+                <div class="card-body">
+                    <h3>Seguro Personal</h3>
+                    <p>Respaldamos tu tranquilidad y la de tu familia frente a eventualidades y emergencias personales.
+                    </p>
+                </div>
+            </div>
+
+            <div class="insurance-card">
+                <div class="card-image-container">
+                    <img src="assets/investimentos-eua_compressjpg.avif" alt="Seguro de Casas">
+                </div>
+                <div class="card-body">
+                    <h3>Seguro de Casas</h3>
+                    <p>Cuida tu hogar y patrimonio contra incendios, desastres naturales y daños a la propiedad.</p>
+                </div>
+            </div>
+
+            <div class="insurance-card">
+                <div class="card-image-container">
+                    <img src="assets/3309_ImagenPrincipal.png" alt="Seguro Comercial">
+                </div>
+                <div class="card-body">
+                    <h3>Seguro Comercial</h3>
+                    <p>Asegura las instalaciones, activos y la operatividad diaria de tu empresa o negocio.</p>
+                </div>
+            </div>
+
+            <div class="insurance-card">
+                <div class="card-image-container">
+                    <img src="assets/business-leader-holds-umbrella-insurance-260nw-2741898641.jpg" alt="Workers Comp">
+                </div>
+                <div class="card-body">
+                    <h3>Workers' Comp</h3>
+                    <p>Cobertura médica y compensación salarial obligatoria para la protección de tus empleados.</p>
+                </div>
+            </div>
+
+            <div class="insurance-card">
+                <div class="card-image-container">
+                    <img src="assets/renters-insurance-clipart-sm.png" alt="Seguro de Renters">
+                </div>
+                <div class="card-body">
+                    <h3>Renters Insurance</h3>
+                    <p>Protege tus pertenencias y bienes personales dentro de tu vivienda rentada a un costo accesible.
+                    </p>
+                </div>
+            </div>
+
+            <div class="insurance-card">
+                <div class="card-image-container">
+                    <img src="assets/Seguro-de-Responsabilidad-Civil-para-Empresas-1024x683.jpg"
+                        alt="General Liability">
+                </div>
+                <div class="card-body">
+                    <h3>General Liability</h3>
+                    <p>Responsabilidad civil para proteger tu negocio ante reclamos de terceros o daños a la propiedad.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección "Trabajamos con" (Diagrama Lateral Personalizado) -->
+    <section class="partners-diagram-section" id="aliados">
+        <div class="diagram-wrapper">
+
+            <!-- Círculo Central Izquierdo -->
+            <div class="diagram-main-circle">
+                <h2>Trabajamos<br><span>con</span></h2>
+            </div>
+
+            <!-- Contenedor Derecha con Conectores y Tarjetas -->
+            <div class="diagram-list">
+                <div class="diagram-item">
+                    <div class="connector-line"></div>
+                    <div class="partner-card">General Nacional</div>
+                </div>
+                <div class="diagram-item">
+                    <div class="connector-line"></div>
+                    <div class="partner-card">Geico</div>
+                </div>
+                <div class="diagram-item">
+                    <div class="connector-line"></div>
+                    <div class="partner-card">Progressive</div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Sección de Contacto Final con Botones Integrados -->
+    <section class="contact-section" id="contacto">
+        <div class="contact-card">
+            <h2>¿Tienes dudas o necesitas atención personalizada?</h2>
+            <p>Ponte en contacto con nuestros asesores inmediatamente a través de nuestros canales directos:</p>
+
+            <div class="contact-buttons-group">
+                <a href="tel:703 304 4468" class="btn-contact-action btn-phone">
+                    <i class="fa-solid fa-phone"></i> Llámanos directamente
+                </a>
+                <a href="https://wa.me/703 304 4468" target="_blank" class="btn-contact-action btn-whatsapp">
+                    <i class="fa-brands fa-whatsapp"></i> Chat en WhatsApp
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ventana Modal de Cotización -->
+    <div class="modal-overlay" id="quoteModal">
+        <div class="modal-card">
+            <button class="close-modal" id="closeModalBtn">&times;</button>
+            <h2>Cotiza tu seguro</h2>
+            <p class="subtitle">Todos los campos son obligatorios.</p>
+
+            <form id="insurance-form">
+                <div class="form-group">
+                    <label for="nombre">Nombre</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Tu nombre completo" required>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="telefono">Teléfono</label>
+                        <input type="tel" id="telefono" name="telefono" placeholder="(555) 123-4567" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="zipcode">Código postal</label>
+                        <input type="text" id="zipcode" name="zipcode" placeholder="20151" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="tipo-seguro">Tipo de seguro</label>
+                    <select id="tipo-seguro" name="tipo-seguro" required>
+                        <option value="auto">Seguro de auto</option>
+                        <option value="personal">Seguro personal</option>
+                        <option value="casas">Seguro de casas</option>
+                        <option value="comercial">Seguro comercial</option>
+                        <option value="workers-comp">Workers' Comp</option>
+                        <option value="renters">Renters Insurance</option>
+                        <option value="liability">General Liability</option>
+                    </select>
+                </div>
+
+                <div class="checkbox-group">
+                    <input type="checkbox" id="consentimiento" required>
+                    <label for="consentimiento">Acepto que un agente de A&G Insurance Company LLC me contacte por
+                        llamada o mensaje
+                        de texto al teléfono que indiqué.</label>
+                </div>
+
+                <button type="submit" class="btn-primary">Enviar solicitud <i
+                        class="fa-solid fa-arrow-right"></i></button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Pie de Página -->
+    <footer>
+        <p>Este sitio está protegido por reCAPTCHA y Google Póliza de Privacidad y Se aplican términos de servicio.</p>
+        <p>© 2026. Reservados todos los derechos. | Desarrollado para A&G Insurance Company LLC</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
